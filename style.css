@@ -927,9 +927,9 @@ h1 em { font-style: normal; color: var(--gold); }
   /* 가게 이야기 */
   .story-card { padding: 20px 18px; }
   .story-tag { font-size: 0.7rem; letter-spacing: 0.16em; }
-  .story-steps { gap: 4px; }
-  .story-steps li:not(.story-arrow) { gap: 5px; padding: 8px 12px; font-size: 0.95rem; }
-  .story-arrow { font-size: 0.86rem; }
+  .story-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .story-steps li:not(.story-arrow) { justify-content: center; gap: 5px; padding: 8px 6px; font-size: 0.95rem; }
+  .story-arrow { display: none; }
   .craft-table { font-size: 0.9rem; }
   .craft-table thead th,
   .craft-table tbody th,
