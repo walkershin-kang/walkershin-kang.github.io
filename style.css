@@ -840,6 +840,40 @@ h1 em { font-style: normal; color: var(--gold); }
   .story-grid .story-card .story-quote-end { margin-top: auto; }
 }
 
+/* ---------- 지점 안내 ---------- */
+.branch-card {
+  max-width: 720px;
+  margin: 0 auto;
+  border-color: rgba(218, 174, 96, 0.55);
+  background: linear-gradient(180deg, #2b2115, #1a140e);
+  box-shadow: 0 26px 60px -34px rgba(218, 174, 96, 0.32);
+}
+.branch-head h3 {
+  margin: 10px 0 0;
+  color: var(--cream);
+  font-family: var(--serif);
+  font-size: clamp(1.3rem, 3.2vw, 1.6rem);
+  font-weight: 800;
+  line-height: 1.4;
+}
+.branch-head h3 em { font-style: normal; color: var(--gold); }
+.branch-sub {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.branch-info { margin-top: 18px; }
+.branch-info div:first-child { padding-top: 12px; }
+.branch-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 20px;
+}
+@media (max-width: 560px) {
+  .branch-actions { grid-template-columns: 1fr; }
+}
+
 /* ---------- 바닥글 ---------- */
 .site-footer {
   padding: 44px 0 48px;
