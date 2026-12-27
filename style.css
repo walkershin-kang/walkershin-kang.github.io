@@ -806,8 +806,11 @@ h1 em { font-style: normal; color: var(--gold); }
   color: var(--gold-soft);
   font-weight: 700;
 }
-/* story 카드 안에서 인용구를 카드 하단에 정렬 */
-.story-grid .story-card .story-quote-end { margin-top: auto; }
+/* story 카드 안에서 인용구를 카드 하단에 정렬 (모바일은 최소 간격 확보) */
+.story-grid .story-card .story-quote-end { margin-top: 16px; }
+@media (min-width: 861px) {
+  .story-grid .story-card .story-quote-end { margin-top: auto; }
+}
 
 /* ---------- 바닥글 ---------- */
 .site-footer {
@@ -924,8 +927,9 @@ h1 em { font-style: normal; color: var(--gold); }
   /* 가게 이야기 */
   .story-card { padding: 20px 18px; }
   .story-tag { font-size: 0.7rem; letter-spacing: 0.16em; }
-  .story-steps { gap: 6px; }
-  .story-steps li:not(.story-arrow) { padding: 8px 14px; font-size: 0.98rem; }
+  .story-steps { gap: 4px; }
+  .story-steps li:not(.story-arrow) { gap: 5px; padding: 8px 12px; font-size: 0.95rem; }
+  .story-arrow { font-size: 0.86rem; }
   .craft-table { font-size: 0.9rem; }
   .craft-table thead th,
   .craft-table tbody th,
