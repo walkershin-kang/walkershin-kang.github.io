@@ -82,7 +82,10 @@
       { "@type": "PropertyValue", "name": "홀 영업시간", "value": "매일 11:00 ~ 익일 01:00" },
       { "@type": "PropertyValue", "name": "배달 영업시간", "value": "매일 11:00 ~ 익일 02:00" },
       { "@type": "PropertyValue", "name": "주차", "value": "거묵빌딩 지하주차장 2시간 무료 (계산 시 차량번호 말씀)" },
-      { "@type": "PropertyValue", "name": "배달 주문 앱", "value": "배민, 쿠팡이츠, 요기요, 땡겨요, 먹깨비" }
+      { "@type": "PropertyValue", "name": "배달 주문 앱", "value": "배민, 쿠팡이츠, 요기요, 땡겨요, 먹깨비" },
+      { "@type": "PropertyValue", "name": "곱창 손질 공정", "value": "새벽부터 해동 → 세척 → 삶기 순서로 직접 손질. 곱창은 속까지 하나하나 직접 세척" },
+      { "@type": "PropertyValue", "name": "부위별 삶는 시간", "value": "곱창: 물이 끓기 시작하면 약불에서 1시간 · 깐양: 약불에서 2시간 · 대창: 20분 · 막창: 1시간" },
+      { "@type": "PropertyValue", "name": "대창·막창 세척", "value": "굵은소금·밀가루로 박박 문질러 불순물·점액 제거 → 흐르는 물에 여러 번 헹굼" }
     ],
     "amenityFeature": [
       { "@type": "LocationFeatureSpecification", "name": "지하주차장 2시간 무료", "value": true }
@@ -217,6 +220,22 @@
           "@type": "Answer",
           "text": "홀에서 소곱창전골 2·3·4인을 먼저 주문한 고객님 전용 리필 메뉴입니다. 리필 200g, 10,000원입니다."
         }
+      },
+      {
+        "@type": "Question",
+        "name": "곱창 손질과 삶기는 어떻게 하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "새벽부터 해동 → 세척 → 삶기 순서로 직접 손질합니다. 곱창은 속까지 하나하나 직접 세척하고, 물이 끓기 시작하면 약불에서 1시간 삶습니다. 깐양은 약불에서 2시간, 대창은 20분, 막창은 1시간 삶습니다. 대창·막창은 굵은소금·밀가루로 박박 문질러 불순물·점액을 제거한 뒤 흐르는 물에 여러 번 헹굽니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "곱창전골과 모츠나베는 무엇이 다른가요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "곱창전골은 얼큰한 국물에 미나리를 듬뿍, 모츠나베는 담백한 육수에 부추를 듬뿍 넣습니다. 같은 곱창도 육수와 채소가 달라지면 전혀 다른 맛이 됩니다."
+        }
       }
     ]
   }
@@ -234,6 +253,7 @@
       </a>
       <nav class="nav" aria-label="주요 메뉴">
         <a href="#about">소개</a>
+        <a href="#stories">이야기</a>
         <a href="#menu">메뉴</a>
         <a href="#visit">오시는 길</a>
         <a href="#faq">자주 묻는 질문</a>
@@ -303,6 +323,90 @@
           <strong>이전 안내</strong>
           <p>2025년 8월, 오창2산단(장대리 79-1)에서 현재 자리인 거묵빌딩 1층(중심상업로 20, 111·112호)으로 이전했습니다. 옛 주소로 기억하시는 분들께도 같은 가게입니다.</p>
         </aside>
+      </div>
+    </section>
+
+    <!-- ============ 보이지 않는 정성 · 가게 이야기 ============ -->
+    <section id="stories" class="section section-alt" aria-labelledby="stories-title">
+      <div class="wrap">
+        <p class="section-kicker">BEHIND THE DISH · STORY</p>
+        <h2 id="stories-title" class="section-title">보이지 않는 정성 · <em>가게 이야기</em></h2>
+        <p class="section-lead">손님은 완성된 한 접시만 보지만, 그 뒤에는 새벽부터 이어지는 손질과 기다림이 있습니다. 강여사곱창전골 오창본점이 직접 기록한 가게 이야기입니다.</p>
+
+        <div class="story-stack">
+          <article class="card story-card story-card-feature">
+            <span class="story-tag">PREP · 새벽 손질</span>
+            <h3>새벽부터 시작되는 곱창 손질</h3>
+            <p class="story-quote">“새벽부터 시작되는 곱창 손질. 해동 → 세척 → 삶기까지.”</p>
+            <p class="story-body">곱창은 <strong>속까지 하나하나 직접 세척</strong>합니다. 손은 많이 가지만 이 과정이 깔끔한 맛을 만듭니다.</p>
+            <ol class="story-steps" aria-label="곱창 손질 순서">
+              <li><span>01</span>해동</li>
+              <li class="story-arrow" aria-hidden="true">→</li>
+              <li><span>02</span>세척</li>
+              <li class="story-arrow" aria-hidden="true">→</li>
+              <li><span>03</span>삶기</li>
+            </ol>
+          </article>
+
+          <article class="card story-card story-card-feature">
+            <span class="story-tag">CRAFT · 4부위 손질</span>
+            <h3>4부위, 손질과 삶는 시간</h3>
+            <p class="story-body">곱창 손질이 끝나면 이제 삶는 과정입니다. 시간은 조금 더 걸리지만, 잡내를 줄이고 부드러운 식감을 만들기 위한 과정입니다.</p>
+            <table class="craft-table">
+              <caption>부위별 손질과 삶는 시간</caption>
+              <thead>
+                <tr>
+                  <th scope="col">부위</th>
+                  <th scope="col">손질과 삶는 시간</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">곱창</th>
+                  <td>물이 끓기 시작하면 약불에서 <strong class="craft-time">1시간</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">깐양</th>
+                  <td>약불에서 <strong class="craft-time">2시간</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">대창</th>
+                  <td>굵은소금·밀가루로 박박 문질러 불순물·점액 제거 → 흐르는 물에 여러 번 헹굼 → <strong class="craft-time">20분 삶기</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">막창</th>
+                  <td>굵은소금·밀가루로 박박 문질러 불순물·점액 제거 → 흐르는 물에 여러 번 헹굼 → <strong class="craft-time">1시간 삶기</strong></td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="story-quote story-quote-end">“손님은 완성된 한 접시만 보지만, 보이지 않는 과정이 맛의 차이를 만듭니다.”</p>
+          </article>
+
+          <div class="story-grid">
+            <article class="card story-card">
+              <span class="story-tag">MENU NOTE · 오늘의 메뉴</span>
+              <h3>같은 곱창, 다른 매력</h3>
+              <div class="compare-grid">
+                <div class="compare-item">
+                  <span class="compare-name">곱창전골</span>
+                  <p>얼큰한 국물에 <strong>미나리를 듬뿍</strong></p>
+                </div>
+                <div class="compare-item">
+                  <span class="compare-name">모츠나베</span>
+                  <p>담백한 육수에 <strong>부추를 듬뿍</strong></p>
+                </div>
+              </div>
+              <p class="story-quote story-quote-end">“같은 곱창도 육수와 채소가 달라지면 전혀 다른 맛이 됩니다.”</p>
+            </article>
+
+            <article class="card story-card">
+              <span class="story-tag">OWNER'S NOTE · 손님 후기</span>
+              <h3>진짜 내돈내산 후기를 읽고</h3>
+              <p class="story-body">우연히 블로그에서 우리 가게 후기를 발견했습니다. 쿠팡이츠 한그릇에서 미니모둠구이를 직접 주문하신 손님. 곱창·막창·대창·염통 하나하나 자세한 후기와 내장 특유의 향에 대한 솔직한 이야기까지 담긴 진짜 내돈내산 후기.</p>
+              <p class="story-quote story-quote-end">“감사합니다. 더 잘 만들어야지.”</p>
+            </article>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -472,6 +576,14 @@
             <h3><span class="faq-q" aria-hidden="true">Q</span><span class="faq-question">전골짝꿍 모둠구이(만원행복)는 누가 먹을 수 있나요?</span></h3>
             <p class="faq-answer">홀에서 소곱창전골 2·3·4인을 먼저 주문한 고객님 전용 리필 메뉴입니다. 리필 200g, 10,000원입니다.</p>
           </article>
+          <article class="faq-item">
+            <h3><span class="faq-q" aria-hidden="true">Q</span><span class="faq-question">곱창 손질과 삶기는 어떻게 하나요?</span></h3>
+            <p class="faq-answer">새벽부터 해동 → 세척 → 삶기 순서로 직접 손질합니다. 곱창은 속까지 하나하나 직접 세척하고, 물이 끓기 시작하면 약불에서 1시간 삶습니다. 깐양은 약불에서 2시간, 대창은 20분, 막창은 1시간 삶습니다. 대창·막창은 굵은소금·밀가루로 박박 문질러 불순물·점액을 제거한 뒤 흐르는 물에 여러 번 헹굽니다.</p>
+          </article>
+          <article class="faq-item">
+            <h3><span class="faq-q" aria-hidden="true">Q</span><span class="faq-question">곱창전골과 모츠나베는 무엇이 다른가요?</span></h3>
+            <p class="faq-answer">곱창전골은 얼큰한 국물에 미나리를 듬뿍, 모츠나베는 담백한 육수에 부추를 듬뿍 넣습니다. 같은 곱창도 육수와 채소가 달라지면 전혀 다른 맛이 됩니다.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -516,6 +628,7 @@
       </div>
       <nav class="footer-nav" aria-label="바닥글 바로가기">
         <a href="#about">소개</a>
+        <a href="#stories">이야기</a>
         <a href="#menu">메뉴</a>
         <a href="#visit">오시는 길</a>
         <a href="#faq">자주 묻는 질문</a>
