@@ -1,0 +1,47 @@
+# 강여사곱창전골 오창본점 공식 홈페이지 — robots.txt
+# 검색엔진과 AI 검색(챗GPT·클로드·퍼플렉시티 등) 모두에게 전체 공개합니다.
+# 공식 홈페이지 주소: https://walkershin-kang.github.io/
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://walkershin-kang.github.io/sitemap.xml
