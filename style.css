@@ -160,6 +160,7 @@ section[id] { scroll-margin-top: 84px; }
   letter-spacing: 0.03em;
   color: var(--cream);
   line-height: 1.2;
+  text-decoration: none;
 }
 .brand-sub {
   font-size: 0.72rem;
@@ -167,6 +168,35 @@ section[id] { scroll-margin-top: 84px; }
   color: var(--gold);
   white-space: nowrap;
 }
+.branch-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.branch-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 9px;
+  border: 1px solid rgba(218, 174, 96, 0.55);
+  border-radius: 999px;
+  background: rgba(218, 174, 96, 0.06);
+  color: var(--gold);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.branch-pill:hover,
+.branch-pill:focus-visible { background: rgba(218, 174, 96, 0.18); }
+.branch-pill-current {
+  border-color: var(--gold);
+  background: var(--gold);
+  color: #1c1408;
+}
+.branch-pill-current:hover,
+.branch-pill-current:focus-visible { background: var(--gold-soft); }
 .nav {
   display: flex;
   align-items: center;
@@ -940,7 +970,10 @@ h1 em { font-style: normal; color: var(--gold); }
     gap: 0;
   }
   .nav a { padding: 6px 6px; font-size: 0.85rem; }
+  .brand { gap: 6px; }
   .brand-name { font-size: 1.06rem; }
+  .branch-switch { gap: 4px; }
+  .branch-pill { padding: 3px 8px; font-size: 0.7rem; letter-spacing: 0; }
 
   section[id] { scroll-margin-top: 78px; }
 
@@ -984,8 +1017,10 @@ h1 em { font-style: normal; color: var(--gold); }
   .menu-card { padding: 22px 18px; }
   .card { padding: 20px 18px; }
 
-  /* 헤더 메뉴 6개가 360px에서도 한 줄에 들어가도록 */
+  /* 헤더 메뉴 6개와 지점 버튼 2개가 360px에서도 한 줄에 들어가도록 */
   .nav a { padding: 6px 4px; font-size: 0.8rem; }
+  .brand-name { font-size: 1rem; letter-spacing: 0.01em; }
+  .branch-pill { padding: 3px 7px; font-size: 0.66rem; }
 
   /* 가게 이야기 */
   .story-card { padding: 20px 18px; }
