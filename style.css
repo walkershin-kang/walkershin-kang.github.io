@@ -560,6 +560,35 @@ h1 em { font-style: normal; color: var(--gold); }
   gap: 10px;
   margin-top: 18px;
 }
+/* 오창본점 매장 사진 */
+.visit-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+.visit-photo {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgba(218, 174, 96, 0.26);
+  border-radius: var(--radius);
+  background: rgba(218, 174, 96, 0.05);
+}
+.visit-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+.visit-photo figcaption {
+  padding: 12px 16px 14px;
+  color: var(--cream);
+  font-family: var(--serif);
+  font-size: 0.94rem;
+  font-weight: 600;
+  text-align: center;
+}
 
 .delivery-card h3 {
   margin: 0 0 8px;
@@ -1021,6 +1050,7 @@ h1 em { font-style: normal; color: var(--gold); }
   .hero-facts strong { font-size: 0.9rem; text-align: right; }
   .notice { flex-direction: column; gap: 4px; }
   .info-list div { grid-template-columns: 72px 1fr; }
+  .visit-gallery { grid-template-columns: 1fr; gap: 12px; }
   .faq-item { padding: 18px 16px; }
   .faq-item p { padding-left: 0; }
   .kicker::before, .kicker::after { width: 22px; }
