@@ -862,6 +862,25 @@ h1 em { font-style: normal; color: var(--gold); }
 @media (min-width: 861px) {
   .story-grid .story-card .story-quote-end { margin-top: auto; }
 }
+/* 손님이 남긴 방문 후기 카드 */
+.story-meta {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+.story-meta strong {
+  color: var(--gold-soft);
+  font-weight: 700;
+}
+.story-review-grid .story-card .story-body { flex: 1; }
+.story-link {
+  align-self: flex-start;
+  margin-top: 16px;
+}
+@media (max-width: 760px) {
+  .story-link { align-self: stretch; }
+}
 
 /* ---------- 지점 안내 ---------- */
 .branch-card {
