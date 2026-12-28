@@ -190,13 +190,6 @@ section[id] { scroll-margin-top: 84px; }
 }
 .branch-pill:hover,
 .branch-pill:focus-visible { background: rgba(218, 174, 96, 0.18); }
-.branch-pill-current {
-  border-color: var(--gold);
-  background: var(--gold);
-  color: #1c1408;
-}
-.branch-pill-current:hover,
-.branch-pill-current:focus-visible { background: var(--gold-soft); }
 .nav {
   display: flex;
   align-items: center;
