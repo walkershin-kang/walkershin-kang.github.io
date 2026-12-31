@@ -525,6 +525,59 @@ h1 em { font-style: normal; color: var(--gold); }
   text-align: center;
 }
 
+/* ---------- 전국 택배 주문 ---------- */
+.hero-order-btn {
+  box-shadow: 0 12px 30px -10px rgba(230, 189, 116, 0.85);
+}
+.delivery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  max-width: 920px;
+  margin: 0 auto;
+}
+.delivery-item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 26px 24px;
+  border-color: rgba(218, 174, 96, 0.5);
+  background: linear-gradient(180deg, #2b2115, #1a140e);
+  box-shadow: 0 26px 60px -34px rgba(218, 174, 96, 0.32);
+}
+.delivery-item h3 {
+  margin: 4px 0 0;
+  color: var(--cream);
+  font-family: var(--serif);
+  font-size: 1.26rem;
+  font-weight: 800;
+  line-height: 1.4;
+}
+.delivery-desc {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.93rem;
+}
+.delivery-ship {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  margin: 2px 0 0;
+  padding: 6px 13px;
+  border: 1px solid rgba(218, 174, 96, 0.42);
+  border-radius: 999px;
+  background: rgba(218, 174, 96, 0.06);
+  color: var(--gold-soft);
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+.delivery-link { margin-top: auto; }
+.delivery-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
 /* ---------- 오시는 길 ---------- */
 .visit-grid {
   display: grid;
@@ -1087,6 +1140,7 @@ h1 em { font-style: normal; color: var(--gold); }
   .visit-grid { grid-template-columns: 1fr; }
   .channel-grid { grid-template-columns: 1fr; }
   .menu-grid { grid-template-columns: 1fr; }
+  .delivery-grid { grid-template-columns: 1fr; }
   .story-grid { grid-template-columns: 1fr; }
 }
 
@@ -1158,13 +1212,15 @@ h1 em { font-style: normal; color: var(--gold); }
   .brand-name { font-size: 1rem; letter-spacing: 0.01em; }
   .branch-pill { padding: 3px 7px; font-size: 0.66rem; }
 
-  /* 첫 화면 버튼: 2×2 배열 */
+  /* 첫 화면 버튼: 택배 주문은 한 줄 전체, 나머지 2×2 배열 */
   .hero-actions {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
   }
   .hero-actions .btn { width: 100%; padding: 12px 10px; font-size: 0.86rem; }
+  .hero-order-btn { grid-column: 1 / -1; }
+  .delivery-item { padding: 22px 18px; }
 
   /* 가게 이야기 */
   .story-card { padding: 20px 18px; }
