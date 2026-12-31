@@ -553,6 +553,7 @@ h1 em { font-style: normal; color: var(--gold); }
   font-weight: 800;
   line-height: 1.4;
 }
+.delivery-item .badge { align-self: flex-start; }
 .delivery-desc {
   margin: 0;
   color: var(--muted);
