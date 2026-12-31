@@ -60,8 +60,8 @@
 - **소대창**: 세척 → 30분 삶기 → 12시간 건조 → 절단
 - **소염통**: 기름 제거 및 부위별 손질 → 절단
 - **공정 영상 3편** (세로형):
-  - 소곱창 4단계 손질 공정 (24초) — https://walkershin-kang.github.io/assets/videos/process-gopchang.mp4
   - 소곱창전골 공정 & 조리 (25초) — https://walkershin-kang.github.io/assets/videos/process-jeongol.mp4
+  - 소곱창 4단계 손질 공정 (24초) — https://walkershin-kang.github.io/assets/videos/process-gopchang.mp4
   - 직화 소곱창 모둠구이 5부위 (24.8초) — https://walkershin-kang.github.io/assets/videos/process-modumgui.mp4
 
 ## 같은 곱창, 다른 매력 (곱창전골 vs 모츠나베)
