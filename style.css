@@ -303,6 +303,14 @@ h1 em { font-style: normal; color: var(--gold); }
   margin: 26px 0 22px;
 }
 
+/* 네이버 리뷰 · 구글 리뷰는 한 쌍으로 묶어 데스크톱에서도 나란히 놓이게 함 */
+.hero-review-pair {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
 .hero-facts {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -1383,6 +1391,12 @@ h1 em { font-style: normal; color: var(--gold); }
   }
   .hero-actions .btn { width: 100%; padding: 12px 10px; font-size: 0.86rem; }
   .hero-order-btn { grid-column: 1 / -1; }
+  .hero-review-pair {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
   .delivery-item { padding: 22px 18px; }
 
   /* 가게 이야기 */
@@ -1407,7 +1421,7 @@ h1 em { font-style: normal; color: var(--gold); }
 }
 
 @media (max-width: 380px) {
-  .hero-actions { gap: 8px; }
+  .hero-actions, .hero-review-pair { gap: 8px; }
   .hero-actions .btn { padding: 12px 6px; font-size: 0.8rem; }
 }
 
